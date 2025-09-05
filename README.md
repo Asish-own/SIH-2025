@@ -624,11 +624,11 @@ copies or substantial portions of the Software.
 ---
 
 ### Quick Links
-- [🚀 Live Demo](https://your-demo-link.com)
-- [📱 Mobile App](https://play.google.com/store/apps/your-app)
-- [📊 Analytics Dashboard](https://analytics.your-domain.com)
-- [🎥 Video Demo](https://youtube.com/watch?v=your-demo-video)
-- [📖 Documentation](https://docs.your-domain.com)
+- [🚀 Live Demo](https://mental-health-sih-2k25.netlify.app/)
+- [📱 Mobile App](https://mental-health-sih-2k25.netlify.app/)
+- [📊 Analytics Dashboard](https://mental-health-sih-2k25.netlify.app/)
+- [🎥 Video Demo](https://youtube.com/)
+- [📖 Documentation](https://github.com/Asish-own/SIH-2025)
 
 ### Project Status
 - ✅ **MVP Development**: Completed
